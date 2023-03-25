@@ -4,7 +4,7 @@
 browsing experience by blocking content farms and other low-quality websites. We
 take your privacy seriously and are committed to protecting it. This Privacy
 Policy explains how we collect, use, and disclose information in relation to our
-Chrome Extension.
+Chrome extension.
 
 ## Data Collection
 
@@ -33,17 +33,17 @@ unauthorized access, alteration, or disclosure of it.
 
 ## Children's Privacy
 
-Our Extension is not directed towards children under the age of 13. We do not
+Our extension is not directed towards children under the age of 13. We do not
 knowingly collect any personal information from children under the age of 13.
 
 ## Changes to this Privacy Policy
 
 We reserve the right to modify this Privacy Policy at any time. If we make any
-material changes, we will post a notice on the Extension indicating that the
+material changes, we will post a notice on the extension indicating that the
 Privacy Policy has been updated.
 
 ## Contact Us
 
 If you have any questions or concerns about this Privacy Policy or "The Content
-Farm Terminator!" Extension, please contact us at
+Farm Terminator!" extension, please contact us at
 [me@hyperbola.me](mailto:me@hyperbola.me).
